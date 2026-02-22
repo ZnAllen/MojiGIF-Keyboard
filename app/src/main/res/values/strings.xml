@@ -1,0 +1,6 @@
+<resources>
+    <!-- Launcher 顯示名稱 -->
+    <string name="app_name">MojiGIF Keyboard</string>
+    <!-- 系統輸入法列表名稱 -->
+    <string name="keyboard_name">MojiGIF Keyboard</string>
+</resources>
